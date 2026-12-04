@@ -141,7 +141,7 @@ const credits = {
   creator: "DilxzXrS",
   reference: "Zeppeli",
   reference: "KyuuRzy", 
-  reference: " Melvinn"
+  reference: "Melvinn"
 };
 
 module.exports = credits;
