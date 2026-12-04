@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://a.top4top.io/p_37287xrhs1.jpg" width="250"/>
+  <img src="https://e.top4top.io/p_38721hu6c1.jpg" width="250"/>
 </p>
 
 <h1 align="center">WhatsApp Baileys</h1>
